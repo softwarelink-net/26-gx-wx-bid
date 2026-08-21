@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Allow: /tender
+Sitemap: https://26-gx-wx-bid.softwarelink.net/sitemap.xml

@@ -1,0 +1,39 @@
+{
+  "name": "26-gx-wx-bid",
+  "version": "1.0.0",
+  "private": true,
+  "description": "广西壮族自治区人工影响天气水资源保障工程-音视频调度及可视调度指挥显示支撑系统 (GXZC2026-G1-002561-GLZB)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "vue-tsc --noEmit",
+    "db:migrate": "wrangler d1 execute Allworld --remote --file=./schema.sql",
+    "db:migrate:local": "wrangler d1 execute Allworld --local --file=./schema.sql",
+    "db:seed": "wrangler d1 execute Allworld --remote --file=./schema.sql",
+    "deploy:worker": "wrangler deploy",
+    "upload:r2": "node scripts/upload-r2.mjs",
+    "deploy": "npm run build && npm run db:migrate && npm run deploy:worker && npm run upload:r2"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "pinia": "^2.2.6",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241112.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue-tsc": "^2.1.10",
+    "wrangler": "^3.91.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

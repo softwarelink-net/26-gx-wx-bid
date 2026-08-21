@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+    http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+    http://www.google.com/schemas/sitemap-image/1.1
+    http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+  <!-- 首页：广西人影水资源保障可视指挥全景大屏（唯一含 image:image） -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://26-gx-wx-bid.softwarelink.net/dashboard-preview.png</image:loc>
+      <image:title>2026广西人影办音视频调度与指挥显示系统控制台预览</image:title>
+      <image:caption>广西壮族自治区人工影响天气水资源保障工程-音视频调度及可视调度指挥显示支撑系统（GXZC2026-G1-002561-GLZB）区市县三级调度全景大屏 · 雷达 GIS · 空域作业闭环演示截图</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 公开招标公告（免密公示，SEO 核心落地页） -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/tender</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 身份认证 / 登录入口 -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/login</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 可视指挥全景大屏 -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/dashboard</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 区市县三级音视频调度 -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/video-dispatch</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 多源雷达时空 GIS 研判 -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/radar-gis</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 空域审批与作业指令闭环 -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/operation-tasks</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 系统总控与合规审计 -->
+  <url>
+    <loc>https://26-gx-wx-bid.softwarelink.net/system</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>
